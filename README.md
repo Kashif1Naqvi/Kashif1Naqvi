@@ -8,7 +8,7 @@
 
 ### Applied AI Engineer | Backend Systems Engineer | Python • FastAPI • Django • LLM Systems
 
-I am an **Applied AI Engineer and Backend Engineer** with 6+ years of experience building scalable backend systems and AI-powered applications.
+I am an **Applied AI Engineer and Backend Engineer** with 8+ years of experience building scalable backend systems and AI-powered applications.
 
 My work focuses on designing **high-performance APIs, real-time AI systems, and multi-model LLM pipelines** using Python, FastAPI, Django, and modern cloud infrastructure.
 
@@ -36,7 +36,7 @@ I specialize in building **AI-driven platforms**, integrating **Large Language M
 • REST & GraphQL APIs  
 
 ### Cloud & Infrastructure
-• AWS (EC2, S3, Lambda)  
+• AWS (EC2, S3)  
 • Docker & Containerized Systems  
 • CI/CD Pipelines  
 • Linux & Nginx  
@@ -45,7 +45,6 @@ I specialize in building **AI-driven platforms**, integrating **Large Language M
 ### Databases & Data Systems
 • PostgreSQL  
 • MySQL  
-• MongoDB  
 • Redis  
 
 ### Frontend Integration
@@ -82,21 +81,20 @@ These systems were designed to support **high concurrency, real-time analytics, 
 
 ---
 
-# 🧠 AI Systems & Projects (Current Focus)
+# 🧠 AI Systems & Projects
 
-I am currently building and experimenting with **advanced AI backend systems**, including:
+**[rag-document-assistant](https://github.com/Kashif1Naqvi/rag-document-assistant)** — Production RAG service  
+`FastAPI` `ChromaDB` `LangChain` `ONNX embeddings` `Docker` `pytest`  
+Grounded question answering over your own documents. Multi-format ingestion (PDF, web, CSV),
+chunking and vector embedding with all-MiniLM-L6-v2, cosine-similarity retrieval, and answers
+returned with source citations including page number and similarity score. SSE token streaming,
+per-session memory, API-key auth, CLI + REST + web UI.
 
-• LLM Orchestration Engine  
-Multi-model AI system capable of routing requests between different LLM providers with evaluation and fallback strategies.
-
-• AI Knowledge Assistant (RAG)  
-Retrieval-based AI assistant capable of answering domain-specific questions using vector search and contextual embeddings.
-
-• Real-Time AI Conversational Platform  
-Voice-enabled conversational AI system with avatar-synchronized interaction and real-time streaming responses.
-
-• FastAPI AI Backend Starter Template  
-Production-ready backend architecture for AI applications including async processing, background workers, and containerized deployment.
+**[real-time-ai-chat-engine](https://github.com/Kashif1Naqvi/real-time-ai-chat-engine)** — Streaming AI chat backend  
+`FastAPI` `async Python` `WebSockets` `Alembic` `Docker` `GitHub Actions`  
+Modular AI-service layer supporting multiple model providers, streaming LLM responses over
+async APIs and WebSockets, persistent conversation memory, Alembic migrations, and a pytest
+suite covering auth, chat service, memory and WebSocket flows.
 
 ---
 
@@ -112,7 +110,7 @@ FastAPI • Django • Flask • Django REST Framework • Celery
 React.js • Next.js • Redux • HTML • CSS
 
 ### Databases
-PostgreSQL • MySQL • MongoDB • Redis
+PostgreSQL • MySQL • Redis
 
 ### DevOps & Tools
 Docker • AWS • Git • GitHub Actions • CI/CD • Linux
