@@ -41,8 +41,8 @@ I specialize in building **AI-driven platforms**, integrating **Large Language M
 - [ai-visibility-platform](https://github.com/Kashif1Naqvi/ai-visibility-platform) — AI visibility / GEO audit platform: crawls and analyses brand presence across AI search engines, then produces audit reports and recommendations.
 - [rag-document-assistant](https://github.com/Kashif1Naqvi/rag-document-assistant) — Production RAG document Q&A with FastAPI, LangChain, vector search, streaming answers and source citations.
 - [real-time-ai-chat-engine](https://github.com/Kashif1Naqvi/real-time-ai-chat-engine) — Real-time AI chat backend with FastAPI WebSockets, streaming LLM responses and Redis-backed session state.
-- [Education-App](https://github.com/Kashif1Naqvi/Education-App) — Education platform built with Python and Django.
-- [Blog](https://github.com/Kashif1Naqvi/Blog) — Blog application built with Python and Django.
+- [Education-App](https://github.com/Kashif1Naqvi/Education-App) — Education application.
+- [Blog](https://github.com/Kashif1Naqvi/Blog) — Blog application.
 
 ---
 
